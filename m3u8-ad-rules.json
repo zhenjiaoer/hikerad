@@ -429,5 +429,15 @@
    "#EXT-X-KEY:METHOD=NONE\\r*\\n(?:#EXTINF:[\\d.]+,\\r*\\n[^\\r\\n]+\\r*\\n)+#EXT-X-DISCONTINUITY\\r*\\n",
    "#EXT-X-DISCONTINUITY\\r*\\n#EXT-X-KEY:METHOD=NONE\\r*\\n(?:#EXTINF:[\\d.]+,\\r*\\n[^\\r\\n]+\\r*\\n)+"
   ]
+ },
+ {
+  "hosts": [
+   "xb844"
+  ],
+  "name": "xb844",
+  "regex": [
+   "#EXT-X-KEY:METHOD=NONE\\r*\\n(?:#EXTINF:[\\d.]+,\\r*\\n[^\\r\\n]+\\r*\\n)+#EXT-X-DISCONTINUITY\\r*\\n",
+   "#EXT-X-DISCONTINUITY\\r*\\n#EXT-X-KEY:METHOD=NONE\\r*\\n(?:#EXTINF:[\\d.]+,\\r*\\n[^\\r\\n]+\\r*\\n)+"
+  ]
  }
 ]
