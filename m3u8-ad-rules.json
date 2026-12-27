@@ -439,7 +439,9 @@
   "name": "xb844",
   "regex": [
    "#EXT-X-KEY:METHOD=NONE\\r*\\n(?:#EXTINF:[\\d.]+,\\r*\\n[^\\r\\n]+\\r*\\n)+#EXT-X-DISCONTINUITY\\r*\\n",
-   "#EXT-X-DISCONTINUITY\\r*\\n#EXT-X-KEY:METHOD=NONE\\r*\\n(?:#EXTINF:[\\d.]+,\\r*\\n[^\\r\\n]+\\r*\\n)+"
+   "#EXT-X-DISCONTINUITY\\r*\\n#EXT-X-KEY:METHOD=NONE\\r*\\n(?:#EXTINF:[\\d.]+,\\r*\\n[^\\r\\n]+\\r*\\n)+",
+   "(?:#EXTINF:[\\d.]+,\\r*\\n/[^\\r\\n]+\\r*\\n)+#EXT-X-DISCONTINUITY\\r*\\n",
+   "#EXT-X-DISCONTINUITY\\r*\\n(?:#EXTINF:[\\d.]+,\\r*\\n/[^\\r\\n]+\\r*\\n)+"
   ]
  }
 ]
