@@ -432,7 +432,8 @@
  },
  {
   "hosts": [
-   "xb844"
+   "xb844",
+   "xbplay1"
   ],
   "name": "xb844",
   "regex": [
