@@ -53,7 +53,8 @@
       "newljlj.com",
       ".slslvip",
       "jpxm3u8",
-      "bbffsl"
+      "bbffsl",
+      "thm3u8"
     ],
     "name": "jkunnzyx",
     "regex": [
@@ -67,7 +68,9 @@
       "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:3,.*?TO6a.ts",
       "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2,[\\s\\S]*?#EXT-X-DISCONTINUITY",
       "#EXT-X-KEY:METHOD=AES-128,URI=.*?pre_key.*?[\\s\\S]*?#EXT-X-DISCONTINUITY",
-      "#EXT-X-KEY:METHOD=NONE\\r?\\n(?:#EXTINF:(?:5|2\\.5|1\\.067),[^\\n]*\\n[^\\n]+\\n)+#EXT-X-DISCONTINUITY\\r?\\n"
+      "#EXT-X-KEY:METHOD=NONE\\r?\\n(?:#EXTINF:(?:5|2\\.5|1\\.067),[^\\n]*\\n[^\\n]+\\n)+#EXT-X-DISCONTINUITY\\r?\\n",
+      "#EXT-X-DISCONTINUITY\\r?\\n#EXT-X-KEY:METHOD=NONE\\r?\\n(?:#EXTINF:[\\d.]+,[^\\n]*\\n[^\\n]+\\n)+#EXT-X-DISCONTINUITY\\r?\\n",
+      "#EXT-X-KEY:METHOD=NONE\\r?\\n(?:#EXTINF:[\\d.]+,[^\\n]*\\n[^\\n]+\\n)+#EXT-X-DISCONTINUITY\\r?\\n"
     ]
   },
   {
